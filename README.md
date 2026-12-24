@@ -12,7 +12,8 @@ Two modes:
 ## Setup (one time)
 
 ```bash
-cd "/Users/jasoncharwin/Personal Code Projects/Computer Vision/nicolette-face-inator"
+git clone https://github.com/Thespaceblade/nicolette-face-inator.git
+cd nicolette-face-inator
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
