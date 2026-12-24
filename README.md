@@ -1,11 +1,13 @@
-# Nicolette Face-inator
+<h1 align="center">Nicolette Face-inator</h1>
 
-Webcam face matching and blending — make a face, get Nicolette'd.
+<p align="center">Make a face at your webcam. Get Nicolette'd.</p>
+
+<img src=".github/images/banner.png" width="100%" alt="Nicolette Face-inator">
 
 Two modes:
 
-1. **`main.py`** — labeled emotion folders → meme popup  
-2. **`face_blend.py`** — drop unlabeled face photos → live similarity match → blend that photo onto your face
+1. **`main.py`**: labeled emotion folders, matched to a meme popup
+2. **`face_blend.py`**: drop in unlabeled face photos, and the closest match is blended onto your face live
 
 ## Setup (one time)
 
