@@ -1,8 +1,10 @@
-<h1 align="center">Nicolette Face-inator</h1>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset=".github/images/cover.jpg">
+  <source type="image/avif" srcset=".github/images/cover.avif">
+  <img src=".github/images/cover.webp" width="100%" alt="Nicolette Face-inator: make a face at your webcam">
+</picture>
 
 <p align="center">Make a face at your webcam. Get Nicolette'd.</p>
-
-<img src=".github/images/banner.png" width="100%" alt="Nicolette Face-inator">
 
 Two modes:
 
